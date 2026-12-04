@@ -2,7 +2,7 @@
 
 **NominaCode by RabieMan Labs — Trilingual Name Numerology & Gematria (Hebrew · Arabic · English)**
 
-האתר הציבורי של **NominaCode**, נומרולוגיה של שמות בעברית, בערבית ובאנגלית, מבית [RabieMan Labs](https://rabieman.github.io/).
+האתר הציבורי של **NominaCode**, נומרולוגיה של שמות בעברית, בערבית ובאנגלית, מבית [RabieMan Labs](https://rabiemanlabs.com/).
 הקוד של האפליקציה נמצא בריפו פרטי. כאן יש רק את מה שחייב להיות ציבורי. האתר מתפרסם ב-GitHub Pages מ-`main`.
 
 The public website of NominaCode. The app code lives in a private repo; this repo holds only the public pages.
@@ -20,7 +20,7 @@ The public website of NominaCode. The app code lives in a private repo; this rep
 
 ## תוכן · Content
 
-- **קשר:** rabieman.labs+nominacode@gmail.com
+- **קשר:** nominacode@rabiemanlabs.com
 - **סרטון:** סרטון נפרד לכל שפה (אפליקציה בין-לאומית, 3.12.2026), "לא רשום" עד החשיפה, מתחת לכותרת של אותה שפה: עברית `0yFGl8q9b0g`, ערבית `Cxk9S9wVPGw`, אנגלית `X-zQc13jZ90`. לכל שפה תמונת שער משלה `img/promo-poster-<lang>.jpg` (התמונה הממוזערת של אותה שפה ביוטיוב, עם תגי שתי החנויות: `nominacode-app/store/promo/youtube-thumbnail-<lang>.jpg`); נטען מ-youtube-nocookie רק בלחיצה, כך שהדף לא פונה ל-YouTube לפני כן (מוזכר גם במדיניות הפרטיות).
 - **בורר שפות:** עברית · العربية · English בראש הדף, בסגול של האפליקציה, כמו באתר הבית: שפה אחת בכל פעם, נשמרת עם אותו מפתח `rl_lang` של rabieman.github.io; `?lang=he|ar|en` או `#ar` / `#en` פותחים שפה ישירות, והקישורים המשפטיים בתחתית עוברים באותה שפה.
 - **תמונת שיתוף:** `img/og.jpg` (1200×630). היא נוצרת בריפו הפרטי עם `python3 tools/store_graphics.py` (`store/og-he.jpg`). אחרי שמחליפים אותה, מעלים את `?v=` בתגיות ה-OG ומרעננים ב-Facebook Sharing Debugger.
