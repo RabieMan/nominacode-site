@@ -3,7 +3,7 @@
 **NominaCode by RabieMan Labs — Trilingual Name Numerology & Gematria (Hebrew · Arabic · English)**
 
 האתר הציבורי של **NominaCode**, נומרולוגיה של שמות בעברית, בערבית ובאנגלית, מבית [RabieMan Labs](https://rabiemanlabs.com/).
-הקוד של האפליקציה נמצא בריפו פרטי. כאן יש רק את מה שחייב להיות ציבורי. האתר מתפרסם ב-GitHub Pages מ-`main`, בכתובת https://nominacode.rabiemanlabs.com/ (קובץ `CNAME`; רשומת CNAME ב-Cloudflare, ענן אפור, כדי שהדפים המשפטיים ימשיכו להיפתח בתוך האפליקציה). מ-4.12.2026; הכתובת הקודמת rabieman.github.io/nominacode-site/ מפנה לכאן.
+הקוד של האפליקציה נמצא בריפו פרטי. כאן יש רק את מה שחייב להיות ציבורי. האתר מתפרסם ב-GitHub Pages מ-`main`. המעבר לכתובת https://nominacode.rabiemanlabs.com/ נוסה ב-4.12.2026 והוחזר: עד 1.0.3 האפליקציה פותחת את הדפים המשפטיים מהכתובת כאן, ואחרי ההפניה הם נשארו לבנים בתוך האפליקציה. הכתובת תחובר רק אחרי שגרסה שפונה ישירות לכתובת החדשה תאושר בשתי החנויות.
 
 The public website of NominaCode. The app code lives in a private repo; this repo holds only the public pages.
 
@@ -11,10 +11,10 @@ The public website of NominaCode. The app code lives in a private repo; this rep
 
 | דף · Page | שפות · Languages | כתובת · URL |
 |---|---|---|
-| דף הבית · Landing | עברית · العربية · English (בורר שפות) | https://nominacode.rabiemanlabs.com/ |
-| מדיניות פרטיות · Privacy | he · ar · en (`?lang=he\|ar\|en`) | https://nominacode.rabiemanlabs.com/privacy.html |
-| תנאי שימוש · Terms | he · ar · en | https://nominacode.rabiemanlabs.com/terms.html |
-| הודעות צד שלישי · Notices | he · ar · en | https://nominacode.rabiemanlabs.com/licenses.html (הקישור נמצא בסוף דף התנאים) |
+| דף הבית · Landing | עברית · العربية · English (בורר שפות) | https://rabieman.github.io/nominacode-site/ |
+| מדיניות פרטיות · Privacy | he · ar · en (`?lang=he\|ar\|en`) | https://rabieman.github.io/nominacode-site/privacy.html |
+| תנאי שימוש · Terms | he · ar · en | https://rabieman.github.io/nominacode-site/terms.html |
+| הודעות צד שלישי · Notices | he · ar · en | https://rabieman.github.io/nominacode-site/licenses.html (הקישור נמצא בסוף דף התנאים) |
 
 הקישור למדיניות הפרטיות הוא הקישור שמוזן ב-Play Console. האפליקציה פותחת את שלושת הדפים המשפטיים מתוך מסך "אודות", בשפה שנבחרה.
 
