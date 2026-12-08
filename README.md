@@ -44,4 +44,6 @@ The public website of NominaCode. The app code lives in a private repo; this rep
 
 ## היסטוריה
 
+- next/1.0.6 (יעלה עם 1.0.6): `licenses.html` לפי מערכת ההפעלה (`?os=ios|android`), Preferences ו-iOS, קישור רישיון Heebo; בחלק האנגלי של דף הבית בלי המשפט על הלמ"ס.
+
 - 7.12.2026: `privacy.html` – נוסף שהאפליקציה בודקת בכל פתיחה אם האתר זמין ואם יש גרסה חדשה בחנות, בלי מידע אישי (he/ar/en); העותק באפליקציה מתעדכן ב-1.0.6.
